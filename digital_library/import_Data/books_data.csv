@@ -1,0 +1,41 @@
+book_id,book_name,author,author_email,price,published_date,available_stocks
+1,The Alchemist,Paulo Coelho,paulo.coelho@books.com,399.00,2023-01-15 10:30:00,45
+2,To Kill a Mockingbird,Harper Lee,harper.lee@books.com,450.00,2023-02-20 14:15:00,32
+3,1984,George Orwell,george.orwell@books.com,425.00,2023-03-10 09:00:00,28
+4,Pride and Prejudice,Jane Austen,jane.austen@books.com,375.00,2023-04-05 11:45:00,50
+5,The Great Gatsby,F. Scott Fitzgerald,fscott.fitzgerald@books.com,410.00,2023-05-12 16:20:00,38
+6,Harry Potter and the Philosopher's Stone,J.K. Rowling,jk.rowling@books.com,599.00,2023-06-18 10:00:00,65
+7,The Catcher in the Rye,J.D. Salinger,jd.salinger@books.com,380.00,2023-07-22 13:30:00,22
+8,The Hobbit,J.R.R. Tolkien,jrr.tolkien@books.com,525.00,2023-08-14 15:45:00,41
+9,Fahrenheit 451,Ray Bradbury,ray.bradbury@books.com,395.00,2023-09-08 09:15:00,30
+10,Jane Eyre,Charlotte Bronte,charlotte.bronte@books.com,420.00,2023-10-25 12:00:00,27
+11,The Book Thief,Markus Zusak,markus.zusak@books.com,475.00,2023-11-30 14:30:00,35
+12,The Chronicles of Narnia,C.S. Lewis,cs.lewis@books.com,550.00,2023-12-15 10:45:00,48
+13,Animal Farm,George Orwell,george.orwell@books.com,350.00,2024-01-20 11:20:00,40
+14,Brave New World,Aldous Huxley,aldous.huxley@books.com,415.00,2024-02-14 16:00:00,25
+15,The Lord of the Rings,J.R.R. Tolkien,jrr.tolkien@books.com,899.00,2024-03-10 09:30:00,52
+16,The Kite Runner,Khaled Hosseini,khaled.hosseini@books.com,460.00,2024-04-18 13:45:00,33
+17,Life of Pi,Yann Martel,yann.martel@books.com,440.00,2024-05-22 15:15:00,29
+18,The Da Vinci Code,Dan Brown,dan.brown@books.com,495.00,2024-06-12 10:00:00,44
+19,The Hunger Games,Suzanne Collins,suzanne.collins@books.com,425.00,2024-07-08 14:20:00,58
+20,Twilight,Stephenie Meyer,stephenie.meyer@books.com,385.00,2024-08-15 11:30:00,36
+21,The Fault in Our Stars,John Green,john.green@books.com,399.00,2024-09-20 16:45:00,42
+22,Gone Girl,Gillian Flynn,gillian.flynn@books.com,455.00,2024-10-10 09:00:00,31
+23,The Girl with the Dragon Tattoo,Stieg Larsson,stieg.larsson@books.com,510.00,2024-11-05 12:30:00,26
+24,The Shining,Stephen King,stephen.king@books.com,480.00,2024-12-01 15:00:00,39
+25,Dune,Frank Herbert,frank.herbert@books.com,625.00,2025-01-15 10:15:00,47
+26,Foundation,Isaac Asimov,isaac.asimov@books.com,540.00,2025-02-10 13:00:00,34
+27,Neuromancer,William Gibson,william.gibson@books.com,465.00,2025-03-18 11:45:00,28
+28,Snow Crash,Neal Stephenson,neal.stephenson@books.com,490.00,2025-04-22 14:30:00,37
+29,The Handmaid's Tale,Margaret Atwood,margaret.atwood@books.com,430.00,2025-05-12 09:20:00,43
+30,Beloved,Toni Morrison,toni.morrison@books.com,445.00,2025-06-08 16:10:00,30
+31,One Hundred Years of Solitude,Gabriel Garcia Marquez,gabriel.marquez@books.com,520.00,2025-07-14 10:50:00,25
+32,The Color Purple,Alice Walker,alice.walker@books.com,410.00,2025-08-20 13:15:00,32
+33,Slaughterhouse-Five,Kurt Vonnegut,kurt.vonnegut@books.com,395.00,2025-09-16 15:40:00,29
+34,Catch-22,Joseph Heller,joseph.heller@books.com,435.00,2025-10-22 11:00:00,36
+35,The Road,Cormac McCarthy,cormac.mccarthy@books.com,405.00,2025-11-18 14:25:00,41
+36,Cloud Atlas,David Mitchell,david.mitchell@books.com,555.00,2025-12-10 09:45:00,27
+37,The Name of the Wind,Patrick Rothfuss,patrick.rothfuss@books.com,575.00,2026-01-05 12:20:00,49
+38,American Gods,Neil Gaiman,neil.gaiman@books.com,505.00,2026-01-25 15:30:00,38
+39,Good Omens,Terry Pratchett,terry.pratchett@books.com,470.00,2026-01-30 10:05:00,44
+40,The Martian,Andy Weir,andy.weir@books.com,420.00,2026-01-31 13:50:00,56
